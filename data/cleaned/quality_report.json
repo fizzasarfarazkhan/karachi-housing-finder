@@ -1,0 +1,8 @@
+{
+  "raw_listings": 23,
+  "duplicates_removed": 1,
+  "negative_prices_dropped": 1,
+  "outlier_prices_dropped": 1,
+  "missing_year_built_kept": 4,
+  "clean_listings": 20
+}

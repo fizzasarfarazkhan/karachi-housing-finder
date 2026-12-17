@@ -1,0 +1,24 @@
+listing_id,title,area_raw,bedrooms,baths,sqft,price_crore,year_built
+H101,Modern 3-Bed Flat near Bukhari,DHA Phase 6,3,3,1850,4.2,2021
+H102,Corner 4-Bed Portion Phase 6, dha phase 6 ,4,4,2700,6.8,2019
+H103,Luxury 5-Bed Bungalow,DHA-6,5,6,4500,9.5,2022
+H104,2-Bed Executive Apartment,DHA Phase 6,2,2,1250,2.8,
+H105,Sea-View 3-Bed Apartment,Clifton,3,3,2100,5.2,2020
+H106,Cozy 2-Bed Flat Block 2, clifton ,2,2,1150,2.4,2017
+H107,Spacious 4-Bed Penthouse,CLIFTON,4,5,3200,8.5,2023
+H108,3-Bed Family Flat Block 5,Clifton,3,3,1750,3.9,
+H109,Renovated 3-Bed Portion,PECHS,3,3,1800,3.6,2018
+H110,4-Bed Independent House, pechs ,4,4,2600,6.2,2015
+H111,2-Bed Starter Apartment,PECHS,2,2,1100,1.9,2016
+H112,3-Bed Upper Portion,PECHS,3,3,1650,3.1,
+H113,3-Bed Flat Block 13-D,Gulshan-e-Iqbal,3,3,1550,2.3,2019
+H114,2-Bed Budget Flat, gulshan ,2,2,950,1.3,2014
+H115,4-Bed Family House Block 7,Gulshan,4,4,2400,4.5,2016
+H116,3-Bed Corner Apartment,Gulshan-e-Iqbal,3,2,1450,2.0,2020
+H117,2-Bed Neat Flat Block H,North Nazimabad,2,2,1000,1.4,2015
+H118,3-Bed Portion Block L, north nazimabad ,3,3,1600,2.5,2018
+H119,4-Bed House Block N,North Nazimabad,4,4,2300,4.1,2017
+H120,5-Bed Large Family Home,North Nazimabad,5,5,3100,5.9,
+H101,Modern 3-Bed Flat near Bukhari,DHA Phase 6,3,3,1850,4.2,2021
+H121,Broken Negative Price Listing,Clifton,2,2,1100,-2.5,2019
+H122,Extreme Typo Mansion,DHA Phase 6,4,4,2500,999.0,2021
